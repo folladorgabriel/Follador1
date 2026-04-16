@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Ange</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin-top: 100px;
+    }
+
+    #container {
+      position: relative;
+      height: 300px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      cursor: pointer;
+      position: absolute;
+    }
+
+    #sim {
+      left: 45%;
+    }
+
+    #nao {
+      left: 55%;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Você ficaria com o Gabriel Follador??</h1>
+
+  <div id="container">
+    <button id="sim">Sim</button>
+    <button id="nao" onclick="resposta()">Não</button>
+  </div>
+
+  <script>
+    const botaoSim = document.getElementById("sim");
+
+    botaoSim.addEventListener("mouseover", () => {
+      const container = document.getElementById("container");
+
+      const maxX = container.clientWidth - botaoSim.offsetWidth;
+      const maxY = container.clientHeight - botaoSim.offsetHeight;
+
+      const randomX = Math.random() * maxX;
+      const randomY = Math.random() * maxY;
+
+      botaoSim.style.left = randomX + "px";
+      botaoSim.style.top = randomY + "px";
+    });
+
+    function resposta() {
+      alert("KKKKKKK");
+    }
+  </script>
+
+</body>
+</html>
